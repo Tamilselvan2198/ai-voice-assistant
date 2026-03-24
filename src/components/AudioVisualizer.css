@@ -1,0 +1,8 @@
+.audio-visualizer {
+  width: 100%;
+  max-width: 300px;
+  height: 100px;
+  background: #000;
+  border-radius: 10px;
+  margin: 10px 0;
+}

@@ -1,0 +1,61 @@
+.voice-changer {
+  margin: 20px 0;
+}
+
+.voice-changer h3 {
+  color: #333;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.voice-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.voice-option {
+  padding: 10px 15px;
+  border: 2px solid #007bff;
+  background: white;
+  color: #007bff;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.voice-option:hover {
+  background: #007bff;
+  color: white;
+}
+
+.voice-option.active {
+  background: #007bff;
+  color: white;
+}
+
+.voice-option.speaking {
+  animation: pulse 1.5s infinite;
+  background: #28a745;
+  border-color: #28a745;
+}
+
+.voice-option:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
